@@ -1,0 +1,22 @@
+# Compiled objects
+*.o
+
+# Module files
+*.mod
+*.smod
+
+# Libraries
+*.a
+*.so
+
+# results
+*.bin
+
+# Executables
+musicaa
+
+# Build directories
+obj/
+
+# Editor files
+*~
