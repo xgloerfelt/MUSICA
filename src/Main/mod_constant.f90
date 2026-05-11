@@ -199,7 +199,7 @@ module mod_constant
   ! Indicators for LES
   logical :: is_sgs_model ! Subgrid scale modelling
   logical :: is_scale_sim ! Scale-similarity
-  integer :: is_filt_Sij, is_filt_nu
+  logical :: is_filt_Sij, is_filt_nu
   real(wp) :: Cs_SM,Ci_SM
   character(len=6) :: model_LES
   ! Indicators for wall-modeled LES

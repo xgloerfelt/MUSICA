@@ -78,7 +78,7 @@ subroutine setupref
          L_ref=Re_ref*mu_ref/(rho_ref*u_ref)
       !endif
    else
-      Re_ref=L_ref*rho_ref*u_ref/mu_ref
+      if (.not.TGV) Re_ref=L_ref*rho_ref*u_ref/mu_ref
    endif
 
    if (CHAN) then
@@ -280,6 +280,9 @@ subroutine setupref
 
       tscale = 1.0_wp/u_ref
       mu_ref = rho_ref*u_ref*1.0_wp/Re_ref
+
+      ! scaled viscosity (*diffscale) to respect Reynolds analogy
+      cS0=cS0*mu_ref/muw_ref
 
    elseif (STBL) then
       ! Predefined case #5: boundary layers

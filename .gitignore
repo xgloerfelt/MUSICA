@@ -11,6 +11,7 @@
 
 # results
 *.bin
+*.txt
 
 # Executables
 musicaa
@@ -20,3 +21,16 @@ obj/
 
 # Editor files
 *~
+
+# directories
+/tests/SPLEEN/gprof_gfortran/
+/tests/SPLEEN/gprof_gfortran_stats/
+/tests/SPLEEN/gprof_intel/
+/tests/SPLEEN/gprof_intel_stats/
+/tests/SPLEEN/gprof_nvfort/
+/tests/SPLEEN/gprof_nvfort_stats/
+/tests/TGV/gprof_gfortran/
+/tests/TGV/gprof_intel/
+/tests/TGV/gprof_nvfort/
+
+

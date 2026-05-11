@@ -60,23 +60,6 @@ subroutine grid_finalize
   call grid_metrics
   
   if (iproc==0) print *,'Metrics grid OK'
-  
-  ! Enforce metrics
-  if ((TGV).or.(CHIT)) then
-     !deltax=abs(xc(2,1)-xc(1,1))
-     !deltay=abs(yc(1,2)-yc(1,1))
-     !deltaz=abs(z(2)-z(1))
-     deltax=2.0_wp*pi/ngx
-     deltay=2.0_wp*pi/ngx
-     deltaz=2.0_wp*pi/ngx     
-     idx= 1.0_wp/deltax;   idx_v= 1.0_wp/deltax
-     idy= 1.0_wp/deltay;   idy_v= 1.0_wp/deltay
-     idz= 1.0_wp/deltaz;   idz_v= 1.0_wp/deltaz
-  endif
-  if ((CHAN).or.(PHILL)) then
-     idz  = 1.0_wp/deltaz
-     idz_v= 1.0_wp/deltaz
-  endif
 
   ! Computation of wall normals and BC parameters
   ! =============================================

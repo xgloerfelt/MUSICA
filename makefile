@@ -13,11 +13,11 @@
 #FCMODDIR:=-J
 #MODDIR:=.mod
 
-#FC:=mpifort
-#FCSYNTAX:=
-#FCMODDIR:=-module
-#FCMODREADDIR:=-I
-#FCFLAGS:=-O3 -tp=native -Ktrap=fp -r8 -w
+FC:=mpifort
+FCSYNTAX:=
+FCMODDIR:=-module
+FCMODREADDIR:=-I
+FCFLAGS:=-O3 -tp=native -Ktrap=fp -r8 -w -pg
 #FCFLAGS:=-O0 -g -Mbounds -Mchkptr -Ktrap=inv,divz,ovf -traceback -r8
 #FCFLAGS:=-O1 -g -Mbounds -Mchkptr -Ktrap=inv,divz,ovf -Mnovect -Mnofma -traceback
 
@@ -25,13 +25,14 @@
 #FCSYNTAX:=-fsyntax-only
 #FCMODDIR:=-J
 #FCMODREADDIR:=-I
-#FCFLAGS:=-O3 -mavx -ffpe-trap=invalid,zero,overflow -fdefault-real-8 -w
+#FCFLAGS:=-O3 -mavx -ffpe-trap=invalid,zero,overflow -fdefault-real-8 -w -pg
+##FCFLAGS:=-O0 -g -fcheck=all -ffpe-trap=invalid,zero,overflow -fbacktrace -fdefault-real-8 -pg
 
-FC:=mpiifort
-FCSYNTAX:=-syntax-only
-FCMODDIR:=-module
-FCMODREADDIR:=-I
-FCFLAGS:=-O3 -xAVX -fpe0 -r8 -w -diag-disable=10448
+#FC:=mpiifort
+#FCSYNTAX:=-syntax-only
+#FCMODDIR:=-module
+#FCMODREADDIR:=-I
+#FCFLAGS:=-O3 -xAVX -fpe0 -r8 -w -diag-disable=10448 -pg
 #FCFLAGS:=-O0 -r8 -g -traceback -C -fpe0 -warn all,noexternal -debug all -check all -check noarg_temp_created
 #FCFLAGS:=-O0 -r8 -g -traceback -C -fpe0 -warn all,noexternal,nounused -debug all -check all -check noarg_temp_created -diag-disable=10448
 
